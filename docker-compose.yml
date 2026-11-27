@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  rassvero-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: rassvero-coming-soon:latest
+    container_name: rassvero_coming_soon
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    environment:
+      - NODE_ENV=production
