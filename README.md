@@ -67,7 +67,8 @@ Rassvero/
 ├── index.html                     # Primary pre-launch single-page application
 ├── assets/
 │   └── images/
-│       ├── og-image.jpg           # Standard 1200x630 Open Graph preview image
+│       ├── og-image.jpg           # Standard 1200x630 Open Graph preview image (63 KB)
+│       ├── og-square.jpg          # Square 600x600 preview image for WhatsApp (37 KB)
 │       ├── og-image.png           # High-definition Open Graph graphic
 │       ├── logo-clean.png         # High-resolution transparent brand mark (1171x196)
 │       ├── logo-transparent.png   # Full-canvas transparent brand asset
