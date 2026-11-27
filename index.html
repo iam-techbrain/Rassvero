@@ -6,6 +6,22 @@
   <title>Rassvero — Modern Luxury | Launching New Year 2027</title>
   <meta name="description" content="Rassvero opens its doors on New Year 2027 (01.01.2027). A pristine curated e-commerce showcase featuring signature solid perfumes, fine horology, and elevated luxury essentials.">
 
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rassvero.com/">
+  <meta property="og:title" content="Rassvero — Modern Luxury | Launching New Year 2027">
+  <meta property="og:description" content="Discover curated solid perfumes, fine horology, and elevated luxury essentials. Opening worldwide on January 01, 2027.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://rassvero.com/">
+  <meta name="twitter:title" content="Rassvero — Modern Luxury | Launching New Year 2027">
+  <meta name="twitter:description" content="Discover curated solid perfumes, fine horology, and elevated luxury essentials. Opening worldwide on January 01, 2027.">
+  <meta name="twitter:image" content="assets/images/og-image.jpg">
+
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
 
@@ -1137,11 +1153,12 @@
     }
 
     /* ========================================================
-       RIGOROUS RESPONSIVENESS (< 992px, < 768px, < 480px)
+       RIGOROUS MOBILE & TABLET RESPONSIVENESS (< 992px, < 768px, < 480px, < 360px)
        ======================================================== */
     @media (max-width: 992px) {
       .mercedes-grid {
         grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
       }
     }
 
@@ -1151,7 +1168,7 @@
       }
       .vip-grid-card {
         grid-template-columns: 1fr;
-        padding: 32px 24px;
+        padding: 34px 26px;
         text-align: center;
       }
       .vip-perks-list {
@@ -1159,90 +1176,314 @@
         margin: 0 auto 22px;
         text-align: left;
       }
+      .btn-copy-code {
+        width: 100%;
+        justify-content: center;
+      }
     }
 
     @media (max-width: 640px) {
       .container {
         padding: 0 16px;
       }
+
+      /* Top Announcement */
       .top-ribbon {
-        font-size: 0.72rem;
-        padding: 7px 10px;
+        font-size: 0.68rem;
+        padding: 6px 10px;
+        letter-spacing: 0.08em;
+        white-space: normal;
+        line-height: 1.4;
+      }
+      .top-ribbon span.tag {
+        font-size: 0.64rem;
+        padding: 1px 6px;
+      }
+
+      /* Header */
+      header.site-header {
+        padding: 10px 0;
       }
       .brand-logo-wrap img {
-        height: 34px;
+        height: 32px;
       }
       .launch-badge {
         display: none;
       }
-      .btn-vip-header {
-        padding: 8px 14px;
-        font-size: 0.78rem;
+      .header-actions {
+        gap: 8px;
       }
       .cart-btn {
         width: 36px;
         height: 36px;
+        border-radius: 8px;
       }
+      .btn-vip-header {
+        padding: 8px 14px;
+        font-size: 0.78rem;
+        border-radius: 8px;
+      }
+
+      /* Hero Section */
       .hero-section {
-        padding: 42px 0 45px;
+        padding: 36px 0 40px;
+      }
+      .hero-tag {
+        font-size: 0.74rem;
+        padding: 5px 14px;
+        margin-bottom: 16px;
       }
       .hero-title {
-        font-size: 2.15rem;
-        line-height: 1.22;
+        font-size: clamp(1.85rem, 6.2vw, 2.3rem);
+        line-height: 1.2;
         margin-bottom: 14px;
+        padding: 0 4px;
       }
       .hero-subtext {
-        font-size: 1rem;
-        margin-bottom: 26px;
+        font-size: 0.96rem;
+        line-height: 1.6;
+        margin-bottom: 24px;
+        padding: 0 6px;
       }
+
+      /* Countdown Module */
       .countdown-card-wrapper {
-        padding: 18px 12px;
-        margin-bottom: 30px;
+        padding: 16px 12px;
+        border-radius: 16px;
+        margin-bottom: 28px;
+      }
+      .countdown-top-info {
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        text-align: center;
+        margin-bottom: 14px;
+        padding-bottom: 12px;
+      }
+      .countdown-left-title {
+        font-size: 0.74rem;
+      }
+      .countdown-right-target {
+        font-size: 0.72rem;
+        padding: 2px 8px;
       }
       .countdown-columns {
-        gap: 8px;
+        gap: 6px;
       }
       .count-tile {
-        padding: 12px 3px 10px;
+        padding: 10px 2px 8px;
+        border-radius: 10px;
       }
       .count-val {
-        font-size: 1.7rem;
+        font-size: 1.55rem;
+        margin-bottom: 2px;
       }
       .count-lbl {
-        font-size: 0.65rem;
+        font-size: 0.62rem;
+        letter-spacing: 0.08em;
+      }
+
+      /* VIP Form (iOS Zoom Safe: font-size 16px) */
+      .vip-form-box {
+        max-width: 100%;
       }
       .vip-form {
         flex-direction: column;
         padding: 8px;
+        gap: 8px;
+        border-radius: 14px;
       }
       .vip-form input[type="email"] {
-        padding: 8px;
+        padding: 12px 10px;
+        font-size: 16px; /* Prevents auto-zoom on iOS Safari */
         text-align: center;
+        height: 46px;
       }
       .vip-form button {
         width: 100%;
         justify-content: center;
         padding: 12px;
+        height: 46px;
+        font-size: 0.92rem;
+        border-radius: 10px;
       }
+      .perks-ribbon {
+        font-size: 0.76rem;
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      /* Showcase Section */
+      .showcase-section {
+        padding: 55px 0 50px;
+      }
+      .showcase-head {
+        margin-bottom: 30px;
+      }
+      .showcase-eyebrow {
+        font-size: 0.72rem;
+      }
+      .showcase-title {
+        font-size: 1.85rem;
+        margin-bottom: 10px;
+      }
+      .showcase-desc {
+        font-size: 0.92rem;
+      }
+
+      /* 6 Mercedes Cards on Mobile */
       .mercedes-grid {
         grid-template-columns: 1fr;
         gap: 20px;
       }
+      .mercedes-card {
+        border-radius: 16px;
+      }
+      .mercedes-visual-wrap {
+        padding-top: 92%; /* Balanced height on mobile */
+      }
+      .mercedes-body {
+        padding: 18px 16px 20px;
+      }
+      .mercedes-model-name {
+        font-size: 1.22rem;
+        margin-bottom: 6px;
+      }
+      .mercedes-specs-list {
+        gap: 6px;
+        margin: 8px 0 14px;
+        padding: 8px 0;
+      }
+      .spec-row {
+        font-size: 0.76rem;
+        gap: 6px;
+        white-space: normal; /* Graceful wrapping if very narrow */
+        line-height: 1.35;
+      }
+      .spec-key {
+        font-size: 0.7rem;
+      }
+      .spec-val {
+        font-size: 0.76rem;
+      }
+      .mercedes-price {
+        font-size: 1.25rem;
+      }
+      .btn-mercedes-action {
+        padding: 10px 14px;
+        font-size: 0.84rem;
+        border-radius: 8px;
+      }
+
+      /* VIP Pass Section */
+      .vip-section {
+        padding: 50px 0 55px;
+      }
+      .vip-grid-card {
+        padding: 24px 16px;
+        border-radius: 18px;
+        gap: 24px;
+      }
+      .vip-left h3 {
+        font-size: 1.65rem;
+      }
+      .vip-left p {
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+      }
       .vip-perks-list {
         grid-template-columns: 1fr;
+        gap: 8px;
         font-size: 0.82rem;
+        margin-bottom: 20px;
+      }
+      .vip-card-visual {
+        padding: 22px 14px;
+        border-radius: 14px;
+      }
+      .vip-card-logo img {
+        height: 28px;
+      }
+      .vip-card-tier {
+        font-size: 0.68rem;
+      }
+      .vip-card-holder-name {
+        font-size: 1.15rem;
+        margin-bottom: 10px;
       }
       .vip-code-container {
         font-size: 1.15rem;
+        padding: 9px 12px;
       }
-      .toast-deck {
-        bottom: 14px;
-        right: 14px;
-        left: 14px;
+      .vip-code-sub {
+        font-size: 0.7rem;
+      }
+
+      /* Pillars Section */
+      .pillars-section {
+        padding: 50px 0 55px;
+      }
+      .pillars-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .pillar-box {
+        padding: 20px 16px;
+        border-radius: 14px;
+      }
+      .pillar-box h4 {
+        font-size: 1.15rem;
+      }
+      .pillar-box p {
+        font-size: 0.88rem;
+      }
+
+      /* Footer */
+      footer.site-footer {
+        padding: 42px 0 24px;
       }
       .footer-top {
         flex-direction: column;
-        gap: 24px;
+        gap: 22px;
+        margin-bottom: 24px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        font-size: 0.8rem;
+      }
+
+      /* Modal */
+      .modal-box {
+        padding: 26px 18px;
+        border-radius: 16px;
+      }
+      .modal-box h3 {
+        font-size: 1.4rem;
+      }
+
+      /* Toasts */
+      .toast-deck {
+        bottom: 12px;
+        right: 12px;
+        left: 12px;
+      }
+      .toast-item {
+        font-size: 0.82rem;
+        padding: 10px 14px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .hero-title {
+        font-size: 1.7rem;
+      }
+      .count-val {
+        font-size: 1.35rem;
+      }
+      .brand-logo-wrap img {
+        height: 28px;
       }
     }
   </style>
